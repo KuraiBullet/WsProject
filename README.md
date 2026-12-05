@@ -30,9 +30,6 @@ Log in with the email and password you registered. Log out and back in after cha
 - Officials can manage requests, answer questions, update document guidance, and post announcements.
 - Light and dark themes are available.
 
-## Project report
-
-See [PROJECT_REPORT.md](PROJECT_REPORT.md) for the database diagram, syllabus mapping, screenshot checklist, and test log.
 
 
 
